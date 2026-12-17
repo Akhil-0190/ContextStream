@@ -68,6 +68,10 @@ Open `http://localhost:8080`. In the extension settings, set the service address
 - The deployed prototype uses temporary Cloud Run storage for diagnostic files and some local application data. It is a working prototype, not a durable production service.
 - The extension is distributed as a ZIP for manual installation and has not yet been published in the Chrome Web Store.
 
+## Acknowledgements
+
+Developed collaboratively as a team project.
+
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details. Bundled MediaPipe vision runtime and model assets are licensed under Apache 2.0 (see [`extension/vendor/mediapipe/LICENSE`](extension/vendor/mediapipe/LICENSE) and [`extension/models/NOTICE.md`](extension/models/NOTICE.md)).
