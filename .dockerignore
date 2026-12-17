@@ -6,11 +6,6 @@ node_modules/
 coverage/
 dist/
 build/
-Prompt.txt
-developed_till_now.txt
-need_to_develop.txt
-context_transfer.txt
-previous_chat_messages.txt
 *.log
 *.pem
 *.key

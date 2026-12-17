@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Live prototype** | [contextstream-fwci3cdaba-el.a.run.app](https://contextstream-fwci3cdaba-el.a.run.app/) |
-| **Get the browser extension** | [Download ContextStream for Chrome or Brave](https://contextstream-fwci3cdaba-el.a.run.app/downloads/contextstream-extension.zip) |
+| **Get the browser extension** | [Download from GitHub Releases (`v0.1.0`)](https://github.com/Akhil-0190/ContextStream/releases/download/v0.1.0/contextstream-extension.zip) · [Direct mirror (Cloud Run)](https://contextstream-fwci3cdaba-el.a.run.app/downloads/contextstream-extension.zip) |
 
 The prototype is hosted on Google Cloud Run. The extension is currently installed manually; it is not listed in the Chrome Web Store.
 
@@ -67,3 +67,7 @@ Open `http://localhost:8080`. In the extension settings, set the service address
 - Search results can be imperfect or outdated. Check the retailer’s page before relying on a listing.
 - The deployed prototype uses temporary Cloud Run storage for diagnostic files and some local application data. It is a working prototype, not a durable production service.
 - The extension is distributed as a ZIP for manual installation and has not yet been published in the Chrome Web Store.
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details. Bundled MediaPipe vision runtime and model assets are licensed under Apache 2.0 (see [`extension/vendor/mediapipe/LICENSE`](extension/vendor/mediapipe/LICENSE) and [`extension/models/NOTICE.md`](extension/models/NOTICE.md)).
